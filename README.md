@@ -22,7 +22,7 @@ I'm a Computer Science Engineering student specializing in Artificial Intelligen
 ## 🛠️ Tech Stack & Tools
 
 ### Programming Languages
-`Python` `C` `JavaScript`
+`Python` `C` 
 
 ### AI & Machine Learning
 `NumPy` `Pandas` `Scikit-learn` `TensorFlow` `Keras` `Matplotlib`
